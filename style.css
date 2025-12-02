@@ -1,0 +1,267 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.wrapper {
+  letter-spacing: 2px;
+  line-height: 1.5;
+  color: white;
+}
+
+main {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  background-image: url(./images/aerial-shot-people-enjoying-beach-sunny-day.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/*----------------------------------------------- header --------------------------------------------*/
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  padding-bottom: 10rem;
+}
+
+.logo h1 {
+  font-size: 3rem;
+  color: black;
+}
+
+header ul {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+header ul li {
+  list-style: none;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+header .btn {
+  text-decoration: none;
+  border: 3px solid white;
+  padding: 1rem;
+  cursor: pointer;
+}
+
+/*---------------------------------------------- page section-1 ------------------------------------*/
+
+.title {
+  align-self: center;
+  justify-self: start;
+  padding-left: 150px;
+}
+
+.title h1 {
+  font-size: 5rem;
+}
+
+.title h3 {
+  color: aqua;
+  font-weight: 100;
+  padding-bottom: 0.5rem;
+}
+
+.title hr {
+  width: 70px;
+  height: 5px;
+  border: none;
+  background-color: white;
+}
+
+.subtitle {
+  justify-self: center;
+  text-align: center;
+  justify-items: center;
+  padding-top: 15rem;
+}
+
+.subtitle h5 {
+  font-weight: 100;
+  padding-bottom: 0.5rem;
+}
+
+.subtitle hr {
+  width: 60px;
+  height: 4px;
+  border: none;
+  background-color: white;
+  text-align: center;
+}
+
+.subtitle p {
+  justify-self: center;
+  text-align: center;
+  max-width: 400px;
+  padding-top: 1rem;
+  padding-bottom: 4rem;
+}
+
+/*-------------------------------- page section-2 ---------------------------------*/
+
+.page-section-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 4rem;
+  background-color: rgb(238, 214, 175);
+  padding-bottom: 4rem;
+}
+
+.page-section-2 h5 {
+  font-weight: 100;
+  padding-bottom: 0.5rem;
+}
+
+.page-section-2 hr {
+  width: 60px;
+  height: 4px;
+  border: none;
+  background-color: white;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 2rem;
+  padding-top: 2rem;
+}
+
+.card-1,
+.card-2,
+.card-3 {
+  height: 600px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding-bottom: 2rem;
+  align-items: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-align: center;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px,
+    rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.card-1 {
+  background-image: url(./images/fernando-jorge-rmawin9-9gk-unsplash.jpg);
+}
+
+.card-2 {
+  background-image: url(./images/5ad8a40c8a376dbe528b460c.webp);
+}
+
+.card-3 {
+  background-image: url(./images/jan-erik-waider-iceland-volcano-lava-8.jpg);
+}
+
+.cards hr {
+  width: 30px;
+  height: 4px;
+  border: none;
+  background-color: white;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/*------------------------------------------------ page section-3 --------------------------------------*/
+
+.page-section-3 {
+  text-align: center;
+  padding-top: 4rem;
+  background-color: rgb(194, 178, 128);
+}
+
+.page-section-3 h4 {
+  padding-bottom: 2rem;
+}
+
+input {
+  height: 60px;
+  width: 500px;
+  padding-left: 1rem;
+  background-color: rgb(238, 214, 175);
+  border: none;
+  outline: none;
+}
+
+button {
+  text-decoration: none;
+  border: 3px solid white;
+  padding: 1rem 3rem;
+  background-color: transparent;
+  cursor: pointer;
+  color: white;
+  letter-spacing: 3px;
+}
+
+.submit-button {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+/* -------------------------------------------------- footer ------------------------------------------- */
+
+footer {
+  display: flex;
+  background-color: rgb(238, 214, 175);
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  padding-left: 4rem;
+  padding-right: 2rem;
+}
+
+footer .logo h1 {
+  font-size: 3rem;
+  color: white;
+}
+
+footer ul {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+footer ul li {
+  list-style: none;
+}
+
+footer ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+/* ------------------------ cards responsive layout ----------------------------*/
+
+@media (max-width: 1300px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 850px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
